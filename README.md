@@ -240,8 +240,6 @@ SBTI 人格测试首发于 B站UP主 **蛆肉儿串儿**（[UID417038183](https:
 
 ## 仓库结构
 
-
-
 ```
 sbti-skill/
 ├── README.md                # 项目说明（本文件）
@@ -271,6 +269,6 @@ _本测试仅供娱乐，别拿它当诊断、面试、相亲、分手、招魂�
 
 <br>
 
-MIT License © 2026
+MIT License © 2026 [c0dedance][https://github.com/c0dedance/sbti-skill]
 
 </div>
